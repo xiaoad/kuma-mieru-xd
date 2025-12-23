@@ -1,7 +1,7 @@
 # ============================================
 # Build stage
 # ============================================
-FROM oven/bun:1.2-alpine AS builder
+FROM oven/bun:1.3-alpine AS builder
 WORKDIR /app
 
 # 构建时固定的环境变量
@@ -38,7 +38,7 @@ RUN set -e && \
 # ============================================
 # Runtime stage
 # ============================================
-FROM oven/bun:1.2-alpine
+FROM oven/bun:1.3-alpine
 WORKDIR /app
 
 # 运行时的所有 ARG 和 ENV 配置
